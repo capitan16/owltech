@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initProjectFilters();
   initContactForm();
   initProjectDetailNav();
+  initReflectionTabs();
   initOwlEyeTracking();
 });
 
@@ -531,6 +532,41 @@ function initOwlEyeTracking() {
   }
 
   requestAnimationFrame(renderPupils);
+}
+
+/* ==========================================================================
+   8. Pestañas de Reflexiones del Proyecto (proyecto-lactea-40.html)
+   ========================================================================== */
+function initReflectionTabs() {
+  const buttons = document.querySelectorAll('.reflection-tab-btn');
+  const panels = document.querySelectorAll('.reflection-tab-panel');
+  if (!buttons.length || !panels.length) return;
+
+  const activateTab = (button) => {
+    const targetId = button.getAttribute('data-reflection-tab');
+    buttons.forEach(btn => {
+      const isSelected = btn === button;
+      btn.classList.toggle('active', isSelected);
+      btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+    });
+    panels.forEach(panel => {
+      panel.classList.toggle('active', panel.id === targetId);
+    });
+  };
+
+  buttons.forEach((button, index) => {
+    button.addEventListener('click', () => activateTab(button));
+    button.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const nextIndex = e.key === 'ArrowRight'
+          ? (index + 1) % buttons.length
+          : (index - 1 + buttons.length) % buttons.length;
+        buttons[nextIndex].focus();
+        activateTab(buttons[nextIndex]);
+      }
+    });
+  });
 }
 
 

@@ -3358,6 +3358,341 @@ button, input, textarea, select {
   }
 }
 
+/* 5.5 Reflexiones del Proyecto */
+.reflections-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.reflection-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.75rem 1.35rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: #ffffff;
+  color: var(--color-text-muted);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.reflection-tab-btn i {
+  font-size: 0.95rem;
+  color: var(--color-primary);
+  transition: color var(--transition-fast);
+}
+
+.reflection-tab-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.reflection-tab-btn.active {
+  background-color: var(--color-dark);
+  border-color: var(--color-dark);
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.reflection-tab-btn.active i {
+  color: var(--color-primary-light);
+}
+
+.reflection-tab-panel {
+  display: none;
+  animation: reflectionFadeIn 0.28s ease-out;
+}
+
+.reflection-tab-panel.active {
+  display: block;
+}
+
+@keyframes reflectionFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reflections-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.reflection-card,
+.reflection-member-card,
+.reflection-rec-card,
+.reflection-ai-overview,
+.reflection-ai-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.reflection-card:hover,
+.reflection-member-card:hover,
+.reflection-rec-card:hover,
+.reflection-ai-card:hover {
+  border-color: var(--color-border-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.reflection-card {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.reflection-card-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.reflection-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background-color: var(--color-primary-subtle);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.reflection-step {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  margin-bottom: 0.15rem;
+}
+
+.reflection-card h3,
+.reflection-ai-overview h3 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  line-height: 1.3;
+}
+
+.reflection-card p,
+.reflection-member-card p,
+.reflection-rec-card p,
+.reflection-ai-summary p,
+.reflection-ai-card p {
+  font-size: 0.94rem;
+  line-height: 1.72;
+  color: var(--color-text-muted);
+}
+
+.reflection-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.reflection-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.reflection-pill i {
+  color: var(--color-primary);
+}
+
+/* Reflexiones por Integrante */
+.reflections-members-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.reflection-member-card {
+  padding: 1.75rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.reflection-member-head {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.reflection-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.reflection-member-head h3 {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  line-height: 1.25;
+}
+
+.reflection-member-area {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-top: 0.15rem;
+}
+
+/* Recomendaciones ABP */
+.reflections-recs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.reflection-rec-card {
+  padding: 1.85rem 2rem;
+  position: relative;
+}
+
+.reflection-rec-num {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  background-color: var(--color-primary-subtle);
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.85rem;
+}
+
+.reflection-rec-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 0.65rem;
+}
+
+/* Uso de IA Generativa */
+.reflection-ai-overview {
+  padding: 2rem 2.25rem;
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-bg-alt) 100%);
+  border-top: 3px solid var(--color-primary);
+  margin-bottom: 2rem;
+}
+
+.reflection-ai-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.35rem;
+}
+
+.reflection-ai-subhead {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 1.1rem;
+}
+
+.reflections-ai-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.reflection-ai-card {
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.reflection-ai-card-wide {
+  grid-column: 1 / -1;
+  background-color: var(--color-bg-alt);
+}
+
+.reflection-ai-card h5 {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--color-dark);
+}
+
+@media (max-width: 960px) {
+  .reflection-ai-summary,
+  .reflections-ai-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .reflections-two-col,
+  .reflections-members-grid,
+  .reflections-recs-grid,
+  .reflection-ai-summary,
+  .reflections-ai-grid {
+    grid-template-columns: 1fr;
+  }
+  .reflection-card,
+  .reflection-member-card,
+  .reflection-rec-card,
+  .reflection-ai-overview {
+    padding: 1.5rem;
+  }
+  .reflection-tab-btn {
+    padding: 0.65rem 1.05rem;
+    font-size: 0.84rem;
+  }
+}
+
 /* 6. Llamado a la Acción para Inversionistas */
 .detail-cta-section {
   padding: 6rem 1.5rem;
