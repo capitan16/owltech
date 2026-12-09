@@ -585,89 +585,47 @@
           </p>
         </div>
 
-        <!-- Tablero de Métricas de 8 Indicadores -->
-        <div class="kpis-dashboard-grid">
-          
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Estabilidad de Temperatura de Hilado</span>
-              <i class="fa-solid fa-temperature-three-quarters"></i>
+        <!-- Indicador Principal: Evolución del OEE -->
+        <div class="kpi-oee-featured">
+          <div class="kpi-oee-header">
+            <div class="kpi-oee-title-group">
+              <span class="kpi-oee-icon"><i class="fa-solid fa-gauge-high"></i></span>
+              <div>
+                <span class="kpi-oee-eyebrow">Indicador Principal de Desempeño</span>
+                <h3 class="kpi-oee-name">OEE (Eficiencia General de los Equipos)</h3>
+              </div>
             </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Control térmico continuo con sensor TT-02</span>
+            <span class="kpi-oee-delta">
+              <i class="fa-solid fa-arrow-trend-up"></i> +7.5 pp
+            </span>
           </div>
 
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Precisión en Medición de pH</span>
-              <i class="fa-solid fa-vial"></i>
+          <div class="kpi-oee-comparison">
+            <div class="kpi-oee-stat kpi-oee-before">
+              <span class="kpi-oee-stat-label">Línea Base</span>
+              <div class="kpi-oee-stat-val">50.8%</div>
             </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Monitoreo en coagulación y maduración</span>
+
+            <div class="kpi-oee-arrow" aria-hidden="true">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+            <div class="kpi-oee-stat kpi-oee-after">
+              <span class="kpi-oee-stat-label">Con Automatización</span>
+              <div class="kpi-oee-stat-val">58.3%</div>
+            </div>
           </div>
 
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Reducción de Mermas de Proceso</span>
-              <i class="fa-solid fa-arrow-down-short-wide"></i>
+          <div class="kpi-oee-bar-wrap">
+            <div class="kpi-oee-bar">
+              <div class="kpi-oee-bar-base" style="width: 50.8%;"></div>
+              <div class="kpi-oee-bar-gain" style="width: 7.5%;"></div>
             </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Disminución de pérdidas de cuajada y sólidos</span>
-          </div>
-
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Disponibilidad de Línea (Uptime)</span>
-              <i class="fa-solid fa-clock-rotate-left"></i>
+            <div class="kpi-oee-bar-legend">
+              <span><strong>50.8%</strong> operación inicial</span>
+              <span><strong>58.3%</strong> operación proyectada</span>
             </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Supervisión constante y alarmas preventivas</span>
           </div>
-
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Trazabilidad de Lotes Registrada</span>
-              <i class="fa-solid fa-barcode"></i>
-            </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Registro digital de variables por batch</span>
-          </div>
-
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Tiempo de Respuesta ante Desviaciones</span>
-              <i class="fa-solid fa-bell"></i>
-            </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Alarmas sonoras y visuales en SCADA</span>
-          </div>
-
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Rendimiento Quesero Estandarizado</span>
-              <i class="fa-solid fa-chart-line"></i>
-            </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Homogeneidad de humedad y consistencia</span>
-          </div>
-
-          <div class="kpi-dash-card">
-            <div class="kpi-top">
-              <span class="kpi-label">Cumplimiento de Especificaciones</span>
-              <i class="fa-solid fa-circle-check"></i>
-            </div>
-            <div class="kpi-main-val">-</div>
-            <div class="kpi-progress-bar"><div class="kpi-fill" style="width: 50%;"></div></div>
-            <span class="kpi-note">Aseguramiento de calidad en pasta hilada</span>
-          </div>
-
         </div>
 
       </div>
