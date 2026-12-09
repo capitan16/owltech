@@ -2854,6 +2854,67 @@ button, input, textarea, select {
   color: #94a3b8;
 }
 
+/* Diagrama de Línea de Queso (Receta.png) */
+.process-diagram-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-md);
+  margin: 0;
+}
+
+.process-diagram-link {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background-color: #f8fafc;
+}
+
+.process-diagram-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform var(--transition-normal);
+}
+
+.process-diagram-link:hover .process-diagram-img {
+  transform: scale(1.01);
+}
+
+.process-diagram-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  margin-top: 1rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.process-diagram-caption i {
+  color: var(--color-primary);
+  margin-right: 0.35rem;
+}
+
+.process-diagram-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.process-diagram-zoom:hover {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
 /* 4. Perspectiva Financiera */
 .financial-summary-cards {
   display: grid;
