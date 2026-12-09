@@ -3755,6 +3755,39 @@ button, input, textarea, select {
   }
 }
 
+/* Botón de Repositorio GitHub (Documentación Detallada) */
+.detail-hero-actions {
+  margin-top: 1.75rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-github-repo {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  box-shadow: 0 8px 24px -6px rgba(2, 132, 199, 0.35);
+}
+
+.btn-github-repo:hover {
+  background: linear-gradient(135deg, #1e293b 0%, #0284c7 100%);
+  border-color: var(--color-primary-light);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -6px rgba(56, 189, 248, 0.45);
+}
+
+.btn-github-repo .fa-github {
+  font-size: 1.2rem;
+}
+
+.btn-github-repo .fa-arrow-up-right-from-square {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
 /* 6. Llamado a la Acción para Inversionistas */
 .detail-cta-section {
   padding: 6rem 1.5rem;
